@@ -54,7 +54,7 @@ Students will be expected to participate in class discussions, which are crucial
 
 While there is no fixed text for the class, readings will be assigned and students will be expected to research and present projects they find to be of interest.  Code that we create in class (as well as this syllabus) will be published on the class website:
 
-[https://github.com/IDMNYU/MPATE-GE-2633-SP18-DuBois](https://github.com/IDMNYU/MPATE-GE-2633-SP18-DuBois)
+[https://github.com/IDMNYU/MPATE-GE-2633-SP21-DuBois](https://github.com/IDMNYU/MPATE-GE-2633-SP21-DuBois)
 
 **Course Format**
 
